@@ -1,0 +1,9 @@
+Arroz;1;9;18/11/2025;Fornecedor A;18.5;5
+Feijão;2;10;21/11/2025;Fornecedor A;15.99;5
+Macarrão;3;15;22/11/2025;Fornecedor B;7.99;10
+Leite;4;12;18/11/2025;Forcecendor C;3.49;5
+Suco de laranja;5;15;25/11/2025;Fornecedor C;14.9;5
+Queijo mussarela;6;0;27/11/2025;Fornecedor D;9.99;5
+Beterraba;7;5;27/11/2025;Fornecedor E;0.92;5
+Queijo Minas;8;5;29/11/2025;Fornecedor D;36.95;5
+Batata;9;10;30/11/2025;Fornecedor E;2.99;5

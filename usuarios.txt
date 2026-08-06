@@ -1,0 +1,4 @@
+admin;admin;ADMINISTRADOR
+funcionario;funcionario;FUNCIONARIO
+visualizador;visualizador;VISUALIZADOR
+Vitor;Cavassani;ADMINISTRADOR
